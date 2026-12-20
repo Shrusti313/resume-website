@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f4fb;
+    color: #252746;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(120deg, #342c75, #7865c9);
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe28a;
+}
+
+.home {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.profile, .container {
+    background: white;
+    max-width: 850px;
+    width: 100%;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile-icon {
+    background: #6655b5;
+    color: white;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+}
+
+h2 {
+    color: #51419a;
+    margin: 15px 0;
+}
+
+h3 {
+    color: #6655b5;
+    margin: 15px 0 8px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #6655b5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    margin: 15px 5px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #342c75;
+}
+
+section {
+    margin: 22px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #6655b5;
+    color: white;
+}
+
+footer {
+    background: #342c75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .container, .profile {
+        padding: 18px;
+        margin: 15px auto;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+/* Academic Projects */
+
+.project {
+    margin-bottom: 20px;
+}
+
+.project h3 {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.project p {
+    line-height: 1.6;
+}
+/* Contact Form Styling */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    width: fit-content;
+    cursor: pointer;
+}
